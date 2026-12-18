@@ -1,0 +1,11 @@
+{
+  "name": "Priya Shah",
+  "phone": "+44 7700 900123",
+  "email": "priya@example.com",
+  "plan": "Premium",
+  "preferred_channel": "sms",
+  "appointments": [
+    { "date": "2026-12-22", "time": "10:30", "type": "Dental check-up", "status": "booked" }
+  ],
+  "orders": [{ "id": "A-1042", "item": "Electric toothbrush", "status": "shipped" }]
+}
